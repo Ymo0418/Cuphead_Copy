@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Download\\API\uC644\uC131\uBCF8\\API\uC644\uC131\uBCF8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{413245B9-30AC-4F11-96BD-DC4EE27AB47C}|API_\\API_.vcxproj|D:\\Download\\API\uC644\uC131\uBCF8\\API\uC644\uC131\uBCF8\\API_\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{413245B9-30AC-4F11-96BD-DC4EE27AB47C}|API_\\API_.vcxproj|solutionrelative:API_\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{413245B9-30AC-4F11-96BD-DC4EE27AB47C}|API_\\API_.vcxproj|D:\\Download\\API\uC644\uC131\uBCF8\\API\uC644\uC131\uBCF8\\API_\\Scene_Shop.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{413245B9-30AC-4F11-96BD-DC4EE27AB47C}|API_\\API_.vcxproj|solutionrelative:API_\\Scene_Shop.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{413245B9-30AC-4F11-96BD-DC4EE27AB47C}|API_\\API_.vcxproj|D:\\Download\\API\uC644\uC131\uBCF8\\API\uC644\uC131\uBCF8\\API_\\Scene_World.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{413245B9-30AC-4F11-96BD-DC4EE27AB47C}|API_\\API_.vcxproj|solutionrelative:API_\\Scene_World.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "D:\\Download\\API\uC644\uC131\uBCF8\\API\uC644\uC131\uBCF8\\API_\\Player.cpp",
+              "RelativeDocumentMoniker": "API_\\Player.cpp",
+              "ToolTip": "D:\\Download\\API\uC644\uC131\uBCF8\\API\uC644\uC131\uBCF8\\API_\\Player.cpp",
+              "RelativeToolTip": "API_\\Player.cpp",
+              "ViewState": "AQIAAFoAAAAAAAAAAAAgwF8AAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-05T03:05:25.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Scene_World.cpp",
+              "DocumentMoniker": "D:\\Download\\API\uC644\uC131\uBCF8\\API\uC644\uC131\uBCF8\\API_\\Scene_World.cpp",
+              "RelativeDocumentMoniker": "API_\\Scene_World.cpp",
+              "ToolTip": "D:\\Download\\API\uC644\uC131\uBCF8\\API\uC644\uC131\uBCF8\\API_\\Scene_World.cpp",
+              "RelativeToolTip": "API_\\Scene_World.cpp",
+              "ViewState": "AQIAACcAAAAAAAAAAADwvy8AAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-05T03:01:48.84Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Scene_Shop.cpp",
+              "DocumentMoniker": "D:\\Download\\API\uC644\uC131\uBCF8\\API\uC644\uC131\uBCF8\\API_\\Scene_Shop.cpp",
+              "RelativeDocumentMoniker": "API_\\Scene_Shop.cpp",
+              "ToolTip": "D:\\Download\\API\uC644\uC131\uBCF8\\API\uC644\uC131\uBCF8\\API_\\Scene_Shop.cpp",
+              "RelativeToolTip": "API_\\Scene_Shop.cpp",
+              "ViewState": "AQIAADwAAAAAAAAAAAAAAEMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-05T03:00:37.831Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

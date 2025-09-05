@@ -1,0 +1,713 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="00. MainGame">
+      <UniqueIdentifier>{263c111b-30cb-4d3a-9eb8-143a89db5592}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Scene">
+      <UniqueIdentifier>{39795c9a-fa24-42a0-9340-3da60fe39dd9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr">
+      <UniqueIdentifier>{12f73b40-baa9-4211-9a5d-9bf4ffb20780}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\00. ObjMgr">
+      <UniqueIdentifier>{63c18679-2c83-424d-8323-dc1b00241362}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\01. KeyMgr">
+      <UniqueIdentifier>{5c85e40f-c2eb-459c-bf70-e724bed8dcbf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\02. SceneMgr">
+      <UniqueIdentifier>{f998604c-c6a4-42b8-9c73-0546e67b2400}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Scene\01. Scene_World">
+      <UniqueIdentifier>{f051653e-cce7-4fe2-a9e7-234ca8d34067}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\03. BmpMgr">
+      <UniqueIdentifier>{6077e3a3-76cd-4cbd-8f71-7b3ed67f8764}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\04. ScrollMgr">
+      <UniqueIdentifier>{f9eb334e-baf1-4bcd-8543-1a44e80cd8a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\05. CollisionMgr">
+      <UniqueIdentifier>{2bf28618-11a3-4a3f-9f2c-05ac9ef35326}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\06. LineMgr">
+      <UniqueIdentifier>{d355d043-5b16-4e08-bd77-b074bafa3b03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Scene\00. Scene_Logo">
+      <UniqueIdentifier>{126b2100-7d3e-481a-be2f-12d103d093dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05. Util">
+      <UniqueIdentifier>{d0b2251d-08de-46ba-893b-d15ea8503b2f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="05. Util\00. AbstractFactory">
+      <UniqueIdentifier>{a497104f-2a3b-4b39-af1c-44d0a09ceb9f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Scene\02. Scene_Stage1">
+      <UniqueIdentifier>{068abfad-9da4-4ef1-8528-0a76607d0ecf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Scene\03. Scene_Stage2">
+      <UniqueIdentifier>{a4257500-0ab7-4b57-b469-0dba2c3310b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Scene\04. Scene_Stage3">
+      <UniqueIdentifier>{073ff9b3-9ff4-4e29-ae46-3b9a96afacbb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj">
+      <UniqueIdentifier>{186ba7be-c471-4836-a8c9-4821e95ebf96}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06. Weapon">
+      <UniqueIdentifier>{927e6b09-93e8-4a61-a8b5-feb67054b21a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06. Weapon\00. Weapon_Basic">
+      <UniqueIdentifier>{24e9a10e-797f-4be3-b708-2503f2aa3c9d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\07. EffectMgr">
+      <UniqueIdentifier>{42193191-c26d-42fd-bcb4-5ee134a21f36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\08. UIMgr">
+      <UniqueIdentifier>{2922460a-8cf0-4d46-ab15-5d0578722ec1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\09. TileMgr">
+      <UniqueIdentifier>{f2c78766-92d8-4cc0-8c5d-8672af96784b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\10. SoundMgr">
+      <UniqueIdentifier>{71fb22c7-2b26-4ac2-80e2-89e58c2fcfae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\11. PlayerMgr">
+      <UniqueIdentifier>{4364db6a-0b16-4e1e-bb98-29369385faca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\00. Player">
+      <UniqueIdentifier>{166364c1-af7e-457c-8918-066dd6c6fde2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy">
+      <UniqueIdentifier>{d4487504-629c-4cb6-b624-30fa56c26794}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage1">
+      <UniqueIdentifier>{460b715e-b297-405f-af52-84d5728edb95}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage2">
+      <UniqueIdentifier>{8c2325f3-748d-4060-a9b2-ae776bb6a10d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage2\Boss">
+      <UniqueIdentifier>{430e6388-5b9b-4a90-80b9-03c7303269cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage2\Boomerang">
+      <UniqueIdentifier>{a52ac6ab-4c6f-4413-b9d2-a759905ef404}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage2\Rain">
+      <UniqueIdentifier>{0c3b338c-6aa5-42f4-83bb-af7a664476ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage2\Vine">
+      <UniqueIdentifier>{19d00e3e-5f38-4d01-a786-c28847b2f8c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage2\PlatformVine">
+      <UniqueIdentifier>{5679ac83-731d-416a-abcb-a1f34e8b8e14}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage2\Petal">
+      <UniqueIdentifier>{6bec3f09-fec7-443b-aab9-ab353862b70a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\02. Bullet">
+      <UniqueIdentifier>{57291fb0-df5c-4b38-a551-df80c4685aa3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\12. MouseMgr">
+      <UniqueIdentifier>{d95c06eb-9d5c-4e61-ad0a-4d29b0315956}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\08. UIMgr\UI_Child">
+      <UniqueIdentifier>{16e39540-48ca-445b-b8c0-97c6c954047b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\08. UIMgr\UI">
+      <UniqueIdentifier>{e99e01fa-5ee7-40f7-b620-f12d5daa7741}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\08. UIMgr\UI\UI_Ex">
+      <UniqueIdentifier>{1c79f997-de64-4e07-bd1b-853600405432}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\08. UIMgr\UI\UI_Health">
+      <UniqueIdentifier>{10b56a5a-635c-4cdd-ba6e-5214ab3f867f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="01. Mgr\08. UIMgr\UI\UI_StagePanel">
+      <UniqueIdentifier>{8a71d1d2-7319-4946-bb97-ce0c6f96229f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\08. UIMgr\UI\UI_InventoryPanel">
+      <UniqueIdentifier>{c0937a12-10c2-495d-9260-d88eed9c9629}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage3">
+      <UniqueIdentifier>{602ce9dc-9c5b-403d-9e18-0df1c76f5c58}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06. Weapon\01. Weapon_Spread">
+      <UniqueIdentifier>{eca90332-a42d-4af8-b38f-2a0b19c4a300}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\08. UIMgr\UI\UI_EquipPanel">
+      <UniqueIdentifier>{e0cad8e6-758a-4f5c-a05a-d42df9fd304b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage1\Punch">
+      <UniqueIdentifier>{2d7f379e-2ea0-4cd5-a571-8378d31f02ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage1\Ballroller">
+      <UniqueIdentifier>{33941b48-22f3-4ecc-878c-026ea29fa7d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage1\Fall">
+      <UniqueIdentifier>{74929c56-f128-4d99-b8a4-71dab494f02b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage1\Platform">
+      <UniqueIdentifier>{410c6f96-1444-4f6e-aef8-d4fd41031cd9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage1\Cannon">
+      <UniqueIdentifier>{d91e66f9-04ff-446c-b79a-0b3b9cc834c1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage1\CannonBall">
+      <UniqueIdentifier>{cbcc6def-b173-4361-b8d2-7d34008f939f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage1\Balloon">
+      <UniqueIdentifier>{3016631b-3073-4667-9498-6135d56c0c55}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage3\Boss">
+      <UniqueIdentifier>{04f96dab-b932-4ba0-b316-a4f0769be0fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage3\Waffle">
+      <UniqueIdentifier>{eb69893a-192f-4251-9dee-9e1bdcdd5ee7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage3\BaronessBullet">
+      <UniqueIdentifier>{4524db74-a664-4f33-b731-0ec1c5b1d925}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04. Obj\01. Enemy\Stage3\BaronessHead">
+      <UniqueIdentifier>{c4061c52-58c2-4b0c-a618-b91c69db105e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Scene\05. Scene_Shop">
+      <UniqueIdentifier>{fae38c2d-1bd5-4ca2-9181-1c1deb38037c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Mgr\08. UIMgr\UI\UI_Shop">
+      <UniqueIdentifier>{4351e432-8925-4c27-b7fe-2902c18ee6bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Scene\06. Scene_Tuto">
+      <UniqueIdentifier>{44dc2a2e-c512-4125-9de0-d80b4d36f956}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Scene\07. Scene_End">
+      <UniqueIdentifier>{488a8c16-eb1f-49d9-ac58-d67bc0dc074b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="06. Weapon\02. Weapon_Yasuo">
+      <UniqueIdentifier>{26c94fd6-f777-470a-a9ef-cf90825e062f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="API_.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MainGame.h">
+      <Filter>00. MainGame</Filter>
+    </ClInclude>
+    <ClInclude Include="Define.h">
+      <Filter>05. Util</Filter>
+    </ClInclude>
+    <ClInclude Include="KeyMgr.h">
+      <Filter>01. Mgr\01. KeyMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="SceneMgr.h">
+      <Filter>01. Mgr\02. SceneMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>02. Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="BmpMgr.h">
+      <Filter>01. Mgr\03. BmpMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="ScrollMgr.h">
+      <Filter>01. Mgr\04. ScrollMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CollisionMgr.h">
+      <Filter>01. Mgr\05. CollisionMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjMgr.h">
+      <Filter>01. Mgr\00. ObjMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="AbstractFactory.h">
+      <Filter>05. Util\00. AbstractFactory</Filter>
+    </ClInclude>
+    <ClInclude Include="Obj.h">
+      <Filter>04. Obj</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>04. Obj\00. Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Bmp.h">
+      <Filter>01. Mgr\03. BmpMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene_Logo.h">
+      <Filter>02. Scene\00. Scene_Logo</Filter>
+    </ClInclude>
+    <ClInclude Include="LineMgr.h">
+      <Filter>01. Mgr\06. LineMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene_Stage1.h">
+      <Filter>02. Scene\02. Scene_Stage1</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy.h">
+      <Filter>04. Obj\01. Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="Weapon.h">
+      <Filter>06. Weapon</Filter>
+    </ClInclude>
+    <ClInclude Include="Weapon_Basic.h">
+      <Filter>06. Weapon\00. Weapon_Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Bullet.h">
+      <Filter>04. Obj\02. Bullet</Filter>
+    </ClInclude>
+    <ClInclude Include="EffectMgr.h">
+      <Filter>01. Mgr\07. EffectMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect.h">
+      <Filter>01. Mgr\07. EffectMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Weapon_Spread.h">
+      <Filter>06. Weapon\01. Weapon_Spread</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene_Stage2.h">
+      <Filter>02. Scene\03. Scene_Stage2</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene_World.h">
+      <Filter>02. Scene\01. Scene_World</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene_Stage3.h">
+      <Filter>02. Scene\04. Scene_Stage3</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Boss2.h">
+      <Filter>04. Obj\01. Enemy\Stage2\Boss</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Boomerang.h">
+      <Filter>04. Obj\01. Enemy\Stage2\Boomerang</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_PlatformVine.h">
+      <Filter>04. Obj\01. Enemy\Stage2\PlatformVine</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Rain.h">
+      <Filter>04. Obj\01. Enemy\Stage2\Rain</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Vine.h">
+      <Filter>04. Obj\01. Enemy\Stage2\Vine</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Petal.h">
+      <Filter>04. Obj\01. Enemy\Stage2\Petal</Filter>
+    </ClInclude>
+    <ClInclude Include="PlayerMgr.h">
+      <Filter>01. Mgr\11. PlayerMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Player_World.h">
+      <Filter>04. Obj\00. Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Bullet_Basic.h">
+      <Filter>06. Weapon\00. Weapon_Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Tile.h">
+      <Filter>01. Mgr\09. TileMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Line.h">
+      <Filter>01. Mgr\06. LineMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="TileMgr.h">
+      <Filter>01. Mgr\09. TileMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="UIMgr.h">
+      <Filter>01. Mgr\08. UIMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Health.h">
+      <Filter>01. Mgr\08. UIMgr\UI\UI_Health</Filter>
+    </ClInclude>
+    <ClInclude Include="SoundMgr.h">
+      <Filter>01. Mgr\10. SoundMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="fmod.h">
+      <Filter>01. Mgr\10. SoundMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="fmod.hpp">
+      <Filter>01. Mgr\10. SoundMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="fmod_codec.h">
+      <Filter>01. Mgr\10. SoundMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="fmod_dsp.h">
+      <Filter>01. Mgr\10. SoundMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="fmod_errors.h">
+      <Filter>01. Mgr\10. SoundMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="fmod_memoryinfo.h">
+      <Filter>01. Mgr\10. SoundMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="fmod_output.h">
+      <Filter>01. Mgr\10. SoundMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Ex.h">
+      <Filter>01. Mgr\08. UIMgr\UI\UI_Ex</Filter>
+    </ClInclude>
+    <ClInclude Include="MouseMgr.h">
+      <Filter>01. Mgr\12. MouseMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="UI.h">
+      <Filter>01. Mgr\08. UIMgr\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Child.h">
+      <Filter>01. Mgr\08. UIMgr\UI_Child</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Child_Button.h">
+      <Filter>01. Mgr\08. UIMgr\UI_Child</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_StagePanel.h">
+      <Filter>01. Mgr\08. UIMgr\UI\UI_StagePanel</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_InventoryPanel.h">
+      <Filter>01. Mgr\08. UIMgr\UI\UI_InventoryPanel</Filter>
+    </ClInclude>
+    <ClInclude Include="Bullet_Spread.h">
+      <Filter>06. Weapon\01. Weapon_Spread</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_EquipPanel.h">
+      <Filter>01. Mgr\08. UIMgr\UI\UI_EquipPanel</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Punch.h">
+      <Filter>04. Obj\01. Enemy\Stage1\Punch</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Ballroller.h">
+      <Filter>04. Obj\01. Enemy\Stage1\Ballroller</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Fall.h">
+      <Filter>04. Obj\01. Enemy\Stage1\Fall</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Platform.h">
+      <Filter>04. Obj\01. Enemy\Stage1\Platform</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Cannon.h">
+      <Filter>04. Obj\01. Enemy\Stage1\Cannon</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_CannonBall.h">
+      <Filter>04. Obj\01. Enemy\Stage1\CannonBall</Filter>
+    </ClInclude>
+    <ClInclude Include="Bullet_SpreadEx.h">
+      <Filter>06. Weapon\01. Weapon_Spread</Filter>
+    </ClInclude>
+    <ClInclude Include="Bullet_BasicEx.h">
+      <Filter>06. Weapon\00. Weapon_Basic</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Balloon.h">
+      <Filter>04. Obj\01. Enemy\Stage1\Balloon</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect_Const.h">
+      <Filter>01. Mgr\07. EffectMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Boss3.h">
+      <Filter>04. Obj\01. Enemy\Stage3\Boss</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Waffle.h">
+      <Filter>04. Obj\01. Enemy\Stage3\Waffle</Filter>
+    </ClInclude>
+    <ClInclude Include="Bullet_Waffle.h">
+      <Filter>04. Obj\01. Enemy\Stage3\Waffle</Filter>
+    </ClInclude>
+    <ClInclude Include="Enemy_Baroness.h">
+      <Filter>04. Obj\01. Enemy\Stage3\Boss</Filter>
+    </ClInclude>
+    <ClInclude Include="Bullet_Baroness.h">
+      <Filter>04. Obj\01. Enemy\Stage3\BaronessBullet</Filter>
+    </ClInclude>
+    <ClInclude Include="Bullet_BaronessHead.h">
+      <Filter>04. Obj\01. Enemy\Stage3\BaronessHead</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene_Shop.h">
+      <Filter>02. Scene\05. Scene_Shop</Filter>
+    </ClInclude>
+    <ClInclude Include="UI_Shop.h">
+      <Filter>01. Mgr\08. UIMgr\UI\UI_Shop</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene_Tuto.h">
+      <Filter>02. Scene\06. Scene_Tuto</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene_End.h">
+      <Filter>02. Scene\07. Scene_End</Filter>
+    </ClInclude>
+    <ClInclude Include="Weapon_Yasuo.h">
+      <Filter>06. Weapon\02. Weapon_Yasuo</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect_Alpha.h">
+      <Filter>01. Mgr\07. EffectMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Bullet_YasuoEx.h">
+      <Filter>06. Weapon\02. Weapon_Yasuo</Filter>
+    </ClInclude>
+    <ClInclude Include="Bullet_Yasuo.h">
+      <Filter>06. Weapon\02. Weapon_Yasuo</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="API_.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MainGame.cpp">
+      <Filter>00. MainGame</Filter>
+    </ClCompile>
+    <ClCompile Include="KeyMgr.cpp">
+      <Filter>01. Mgr\01. KeyMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="SceneMgr.cpp">
+      <Filter>01. Mgr\02. SceneMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>02. Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="BmpMgr.cpp">
+      <Filter>01. Mgr\03. BmpMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="ScrollMgr.cpp">
+      <Filter>01. Mgr\04. ScrollMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CollisionMgr.cpp">
+      <Filter>01. Mgr\05. CollisionMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjMgr.cpp">
+      <Filter>01. Mgr\00. ObjMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Obj.cpp">
+      <Filter>04. Obj</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>04. Obj\00. Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Bmp.cpp">
+      <Filter>01. Mgr\03. BmpMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene_Logo.cpp">
+      <Filter>02. Scene\00. Scene_Logo</Filter>
+    </ClCompile>
+    <ClCompile Include="LineMgr.cpp">
+      <Filter>01. Mgr\06. LineMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene_Stage1.cpp">
+      <Filter>02. Scene\02. Scene_Stage1</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy.cpp">
+      <Filter>04. Obj\01. Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="Weapon.cpp">
+      <Filter>06. Weapon</Filter>
+    </ClCompile>
+    <ClCompile Include="Weapon_Basic.cpp">
+      <Filter>06. Weapon\00. Weapon_Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Bullet.cpp">
+      <Filter>04. Obj\02. Bullet</Filter>
+    </ClCompile>
+    <ClCompile Include="EffectMgr.cpp">
+      <Filter>01. Mgr\07. EffectMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Effect.cpp">
+      <Filter>01. Mgr\07. EffectMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Weapon_Spread.cpp">
+      <Filter>06. Weapon\01. Weapon_Spread</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene_Stage2.cpp">
+      <Filter>02. Scene\03. Scene_Stage2</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene_World.cpp">
+      <Filter>02. Scene\01. Scene_World</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene_Stage3.cpp">
+      <Filter>02. Scene\04. Scene_Stage3</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Boss2.cpp">
+      <Filter>04. Obj\01. Enemy\Stage2\Boss</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Boomerang.cpp">
+      <Filter>04. Obj\01. Enemy\Stage2\Boomerang</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_PlatformVine.cpp">
+      <Filter>04. Obj\01. Enemy\Stage2\PlatformVine</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Rain.cpp">
+      <Filter>04. Obj\01. Enemy\Stage2\Rain</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Vine.cpp">
+      <Filter>04. Obj\01. Enemy\Stage2\Vine</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Petal.cpp">
+      <Filter>04. Obj\01. Enemy\Stage2\Petal</Filter>
+    </ClCompile>
+    <ClCompile Include="PlayerMgr.cpp">
+      <Filter>01. Mgr\11. PlayerMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Player_World.cpp">
+      <Filter>04. Obj\00. Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Bullet_Basic.cpp">
+      <Filter>06. Weapon\00. Weapon_Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Tile.cpp">
+      <Filter>01. Mgr\09. TileMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Line.cpp">
+      <Filter>01. Mgr\06. LineMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="TileMgr.cpp">
+      <Filter>01. Mgr\09. TileMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="UIMgr.cpp">
+      <Filter>01. Mgr\08. UIMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Health.cpp">
+      <Filter>01. Mgr\08. UIMgr\UI\UI_Health</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundMgr.cpp">
+      <Filter>01. Mgr\10. SoundMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Ex.cpp">
+      <Filter>01. Mgr\08. UIMgr\UI\UI_Ex</Filter>
+    </ClCompile>
+    <ClCompile Include="MouseMgr.cpp">
+      <Filter>01. Mgr\12. MouseMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="UI.cpp">
+      <Filter>01. Mgr\08. UIMgr\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Child.cpp">
+      <Filter>01. Mgr\08. UIMgr\UI_Child</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Child_Button.cpp">
+      <Filter>01. Mgr\08. UIMgr\UI_Child</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_StagePanel.cpp">
+      <Filter>01. Mgr\08. UIMgr\UI\UI_StagePanel</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_InventoryPanel.cpp">
+      <Filter>01. Mgr\08. UIMgr\UI\UI_InventoryPanel</Filter>
+    </ClCompile>
+    <ClCompile Include="Bullet_Spread.cpp">
+      <Filter>06. Weapon\01. Weapon_Spread</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_EquipPanel.cpp">
+      <Filter>01. Mgr\08. UIMgr\UI\UI_EquipPanel</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Punch.cpp">
+      <Filter>04. Obj\01. Enemy\Stage1\Punch</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Ballroller.cpp">
+      <Filter>04. Obj\01. Enemy\Stage1\Ballroller</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Fall.cpp">
+      <Filter>04. Obj\01. Enemy\Stage1\Fall</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Platform.cpp">
+      <Filter>04. Obj\01. Enemy\Stage1\Platform</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Cannon.cpp">
+      <Filter>04. Obj\01. Enemy\Stage1\Cannon</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_CannonBall.cpp">
+      <Filter>04. Obj\01. Enemy\Stage1\CannonBall</Filter>
+    </ClCompile>
+    <ClCompile Include="Bullet_SpreadEx.cpp">
+      <Filter>06. Weapon\01. Weapon_Spread</Filter>
+    </ClCompile>
+    <ClCompile Include="Bullet_BasicEx.cpp">
+      <Filter>06. Weapon\00. Weapon_Basic</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Balloon.cpp">
+      <Filter>04. Obj\01. Enemy\Stage1\Balloon</Filter>
+    </ClCompile>
+    <ClCompile Include="Effect_Const.cpp">
+      <Filter>01. Mgr\07. EffectMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Boss3.cpp">
+      <Filter>04. Obj\01. Enemy\Stage3\Boss</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Waffle.cpp">
+      <Filter>04. Obj\01. Enemy\Stage3\Waffle</Filter>
+    </ClCompile>
+    <ClCompile Include="Bullet_Waffle.cpp">
+      <Filter>04. Obj\01. Enemy\Stage3\Waffle</Filter>
+    </ClCompile>
+    <ClCompile Include="Enemy_Baroness.cpp">
+      <Filter>04. Obj\01. Enemy\Stage3\Boss</Filter>
+    </ClCompile>
+    <ClCompile Include="Bullet_Baroness.cpp">
+      <Filter>04. Obj\01. Enemy\Stage3\BaronessBullet</Filter>
+    </ClCompile>
+    <ClCompile Include="Bullet_BaronessHead.cpp">
+      <Filter>04. Obj\01. Enemy\Stage3\BaronessHead</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene_Shop.cpp">
+      <Filter>02. Scene\05. Scene_Shop</Filter>
+    </ClCompile>
+    <ClCompile Include="UI_Shop.cpp">
+      <Filter>01. Mgr\08. UIMgr\UI\UI_Shop</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene_Tuto.cpp">
+      <Filter>02. Scene\06. Scene_Tuto</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene_End.cpp">
+      <Filter>02. Scene\07. Scene_End</Filter>
+    </ClCompile>
+    <ClCompile Include="Weapon_Yasuo.cpp">
+      <Filter>06. Weapon\02. Weapon_Yasuo</Filter>
+    </ClCompile>
+    <ClCompile Include="Effect_Alpha.cpp">
+      <Filter>01. Mgr\07. EffectMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Bullet_YasuoEx.cpp">
+      <Filter>06. Weapon\02. Weapon_Yasuo</Filter>
+    </ClCompile>
+    <ClCompile Include="Bullet_Yasuo.cpp">
+      <Filter>06. Weapon\02. Weapon_Yasuo</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="API_.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="API_.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="fmodex.dll">
+      <Filter>01. Mgr\10. SoundMgr</Filter>
+    </None>
+    <None Include="fmodexL.dll">
+      <Filter>01. Mgr\10. SoundMgr</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="fmodex_vc.lib">
+      <Filter>01. Mgr\10. SoundMgr</Filter>
+    </Library>
+  </ItemGroup>
+</Project>
